@@ -1,0 +1,141 @@
+/* Background & Layout */
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #4f46e5, #9333ea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Todo Box */
+.todo-box {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input Section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.task-input:focus {
+  border-color: #9333ea;
+  box-shadow: 0px 0px 5px rgba(147, 51, 234, 0.4);
+}
+
+/* Todo List */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.todo-item:hover {
+  background: #f3f4f6;
+}
+
+/* Task Text */
+.task-text {
+  font-size: 1rem;
+  color: #333;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: transform 0.2s, background 0.3s;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.add-btn {
+  background: #9333ea;
+}
+
+.add-btn:hover {
+  background: #7e22ce;
+}
+
+.done-btn {
+  background: #16a34a;
+}
+
+.done-btn:hover {
+  background: #15803d;
+}
+
+.upper-btn {
+  background: #2563eb;
+}
+
+.upper-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+/* Footer Buttons */
+.footer-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
